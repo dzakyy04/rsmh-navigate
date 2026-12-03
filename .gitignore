@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# runtime data & local agent skills
+/data/
+/.taste-skill/
+/.agents/
+skills-lock.json
